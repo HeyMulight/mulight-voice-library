@@ -1,0 +1,77 @@
+.ml-page{margin:0;background:#101113;color:#f9f8f6;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color-scheme:dark}
+.ml-mast,.ml-main{width:min(1160px,92%);margin:auto}
+.ml-mast,.ml-main footer,.ml-intro,.ml-mast div{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.ml-mast{height:80px;border-bottom:1px solid #2b2d32}
+.ml-mast b{border-left:1px solid #5d5f66;padding-left:15px;color:#ff955c;font-size:18px}
+.ml-page a,.ml-voices a{color:inherit;text-decoration:none;font-size:13px}
+.ml-page a:hover,.ml-voices a:hover{text-decoration:underline}
+.ml-intro{margin:38px 0 28px;align-items:flex-end}
+.ml-intro p,.ml-voices .ml-overline{font:600 11px/1.6 ui-monospace,Consolas,monospace;letter-spacing:1.8px;color:#ffab7c;margin:0}
+.ml-intro h1{font-size:clamp(32px,4vw,50px);font-weight:750;line-height:1.2;margin:10px 0 0;letter-spacing:-.05em}
+.ml-intro h1 span{color:#ff955c}
+.ml-intro>div+div,.ml-main footer{color:#a9afb8;font-size:14px}
+.ml-main footer{font-size:12px;padding:20px 0 32px;flex-wrap:wrap}
+.ml-voices,.ml-voices *{box-sizing:border-box}
+.ml-voices{--ink:#f5f5f7;--sub:#afb5bf;--accent:#ff955c;--edge:#34373d;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(355px,1fr);gap:16px;color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color-scheme:dark}
+.ml-voices .ml-crate,.ml-voices .ml-deck{min-width:0;border-radius:18px;background:#191b1f;border:1px solid #303238;padding:22px}
+.ml-voices .ml-deck{background:linear-gradient(145deg,#30251f 0,#1b1d21 41%);display:flex;flex-direction:column;gap:13px}
+.ml-voices .ml-crate{display:flex;flex-direction:column}
+.ml-voices .ml-tools,.ml-voices .ml-actions,.ml-voices .ml-tabs,.ml-voices .ml-row,.ml-voices button,.ml-voices .ml-find{display:flex;align-items:center;gap:8px}
+.ml-voices .ml-row{justify-content:space-between}
+.ml-voices button,.ml-voices select,.ml-voices input,.ml-voices textarea,.ml-voices .ml-find{background:#121417;color:inherit;font:inherit;border:1px solid var(--edge);border-radius:9px;min-width:0;line-height:1.45;height:auto;box-shadow:none}
+.ml-voices select,.ml-voices button,.ml-voices .ml-find{padding:9px 11px;cursor:pointer;justify-content:center;white-space:nowrap}
+.ml-voices select{font-size:13px;height:40px;width:auto}
+.ml-voices .ml-find{flex:1;height:40px;cursor:text;color:var(--sub);margin:0}
+.ml-voices .ml-find input{background:none;border:none;outline:none;color:var(--ink);width:100%;padding:0;height:28px}
+.ml-voices svg{width:16px;height:16px;flex:none}
+.ml-voices .ml-tabs{margin:15px 0;gap:4px;flex-wrap:wrap}
+.ml-voices .ml-tabs button,.ml-voices .ml-link,.ml-voices .ml-star{background:transparent;color:var(--sub);font-size:13px;border:0;padding:6px 8px;gap:4px}
+.ml-voices .ml-tabs button[aria-pressed=true]{color:#ffb186;background:#3d2c24}
+.ml-voices #mlcount{margin-left:auto;font:12px Consolas,monospace;color:var(--sub)}
+.ml-voices #mlgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-content:start;overflow:auto;height:clamp(340px,49vh,496px);padding:0 6px 3px 0;scrollbar-width:thin;scrollbar-color:#555960 transparent;overscroll-behavior:contain;position:relative}
+.ml-voices .ml-tile{position:relative;display:flex;border-radius:12px;background:#212429;border:1px solid var(--edge);min-width:0;align-items:center}
+.ml-voices .ml-pick{flex:1;padding:13px 0 13px 11px;justify-content:flex-start;text-align:left;gap:10px;background:none;border:0;white-space:normal;min-height:73px}
+.ml-voices .ml-pick b{color:var(--ink);font-size:15px;display:block;font-weight:650}
+.ml-voices .ml-pick small{display:block;color:var(--sub);font-size:12px;line-height:1.5;font-weight:400}
+.ml-voices .ml-pick i,.ml-voices #mlplay{border-radius:50%;display:grid;place-items:center;flex:none;width:32px;height:32px;background:#32363e;color:#dde0e5}
+.ml-voices .ml-pick svg{width:14px;height:14px}
+.ml-voices .ml-active{border-color:var(--accent);background:#352720}
+.ml-voices .ml-active i,.ml-voices #mlplay,.ml-voices .ml-primary{background:var(--accent);color:#24150b;border:none}
+.ml-voices .ml-star{padding:9px;flex:none}
+.ml-voices .ml-star[aria-pressed=true] svg,.ml-voices #mlfav[aria-pressed=true] svg{fill:var(--accent);color:var(--accent)}
+.ml-voices .ml-name{gap:4px;flex-wrap:wrap;align-items:baseline}
+.ml-voices .ml-name strong{font-weight:700;font-size:24px;line-height:1.3}
+.ml-voices #mlmeta,.ml-voices #mltime,.ml-voices .ml-hint{color:var(--sub);font-size:12px}
+.ml-voices .ml-track{gap:14px}
+.ml-voices #mlplay{width:40px;height:40px}
+.ml-voices .ml-seek{position:relative;flex:1;height:54px}
+.ml-voices #mlbars{display:flex;gap:1px;align-items:center;position:absolute;inset:0}
+.ml-voices #mlbars i{flex:1;min-height:2px;background:#929aa4;border-radius:2px}
+.ml-voices #mlbars{background:none}
+.ml-voices #mlbars i.ml-lit{background:var(--accent)}
+.ml-voices #mlseek{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0}
+.ml-voices #mltime{font:11px Consolas,monospace;white-space:nowrap}
+.ml-voices .ml-read{padding-bottom:15px;border-bottom:1px solid var(--edge);color:#e2e3e5;align-items:flex-start;font-size:14px;line-height:1.7;min-height:64px}
+.ml-voices .ml-link,.ml-voices #mldownload{color:#ffb48c;padding:3px 0;margin:0}
+.ml-voices .ml-link[hidden],.ml-voices audio[hidden]{display:none}
+.ml-voices label{font-weight:600;margin:0;font-size:14px}
+.ml-voices textarea{display:block;width:100%;resize:vertical;margin:0;padding:11px 12px;min-height:81px;line-height:1.6;flex:1}
+.ml-voices .ml-actions button{flex:1;font-size:13px;padding:9px 5px}
+.ml-voices .ml-primary{font-weight:700;min-height:44px}
+.ml-voices button:hover{filter:brightness(1.14)}
+.ml-voices .ml-tile:hover{border-color:#c48968}
+.ml-voices .ml-hint{line-height:1.6;min-height:20px}
+.ml-voices .ml-empty{grid-column:1/-1;padding:25px 5px;white-space:normal;color:var(--sub)}
+.ml-voices :focus-visible,.ml-voices .ml-find:focus-within,.ml-voices .ml-seek:focus-within{outline:2px solid #ffb080;outline-offset:-2px}
+#toolbox:has(.ml-inside){width:min(1120px,96vw);max-height:94vh;overflow:auto}
+.ml-inside .ml-crate,.ml-inside .ml-deck{padding:16px}
+.ml-inside #mlgrid{height:clamp(286px,50vh,442px)}
+@media(max-width:1030px){.ml-voices{grid-template-columns:minmax(0,1.3fr) minmax(306px,1fr);gap:10px}.ml-voices .ml-crate,.ml-voices .ml-deck{padding:13px}.ml-voices .ml-star{padding:7px 5px}.ml-voices .ml-pick{gap:6px;padding:10px 0 10px 7px}.ml-voices .ml-pick b{font-size:13px}.ml-voices .ml-pick i{width:27px;height:27px}.ml-voices .ml-tabs button{padding:5px}.ml-voices .ml-tools select{padding:6px}.ml-voices .ml-deck{gap:9px}}
+@media(max-width:840px){.ml-voices{display:flex;flex-direction:column}.ml-voices #mlgrid{height:230px}.ml-intro>div+div{display:none}.ml-intro{margin:22px 0}.ml-mast{height:65px}.ml-voices .ml-name strong{font-size:20px}.ml-voices .ml-read{min-height:0;padding-bottom:9px}.ml-voices textarea{flex:auto}.ml-voices .ml-tools{flex-wrap:wrap}.ml-voices .ml-find{flex:1 1 126px}.ml-voices .ml-tabs{margin:9px 0}.ml-voices .ml-tabs button{font-size:12px}.ml-voices .ml-crate,.ml-voices .ml-deck{padding:10px}.ml-voices .ml-seek{height:38px}}
+@media(max-width:485px){.ml-voices .ml-find{flex-basis:100%}.ml-voices select{flex:1;height:34px}.ml-voices #mlgrid{grid-template-columns:1fr;gap:5px;padding-right:2px;height:195px}.ml-voices .ml-pick{min-height:60px;gap:11px;padding-left:10px}.ml-voices .ml-pick b{font-size:15px}.ml-voices .ml-star{padding:13px}.ml-voices .ml-tools{gap:5px}.ml-voices .ml-tabs{gap:2px}.ml-voices #mlcount{font-size:10px}.ml-page .ml-mast b{font-size:16px}.ml-voices .ml-actions{flex-wrap:wrap}.ml-voices .ml-hint{font-size:11px}}
+.ml-voices button:disabled{opacity:.4;cursor:not-allowed}.ml-voices .ml-name strong{overflow-wrap:anywhere}.ml-voices [hidden]{display:none!important}
+#toolbox #ml-root .ml-tools select{flex:0 0 auto;width:auto;max-width:36%;padding-inline:9px;height:40px}
+#toolbox #ml-root .ml-tools label{display:flex;flex:1 1 130px;max-width:none;min-width:0}
+#toolbox #ml-root .ml-tools input{min-width:0;width:100%;padding:0;border:0;background:transparent;margin:0}
+#toolbox #ml-root #vscript{border-radius:9px;padding:11px 12px}
+@media(max-width:640px){#toolbox #ml-root .ml-tools label{flex-basis:100%}#toolbox #ml-root .ml-tools select{flex:1;max-width:none}}

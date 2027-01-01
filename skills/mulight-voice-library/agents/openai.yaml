@@ -1,0 +1,4 @@
+interface:
+  display_name: "沐光配音库"
+  short_description: "试听多语种和方言样音，按角色选声、制作旁白并交付字幕和沐光分轨工程"
+  default_prompt: "用 $mulight-voice-library 打开试听页，帮我选一个适合文案的声音，先试读一句。"

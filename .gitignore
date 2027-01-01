@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.dat
+*.latents
+*.wav
+*.mulight
+.env*
+private/
+voices.json
+node_modules/
+.DS_Store

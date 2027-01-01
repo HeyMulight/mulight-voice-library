@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<base href="./skills/mulight-voice-library/assets/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="沐光配音库，试听普通话、方言和多语种 AI 旁白。挑选角色、收藏、下载 MP3，复制配音指令到 Codex。">
+<title>沐光配音库 · MULIGHT</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="library.css">
+</head>
+<body class="ml-page">
+<header class="ml-mast"><div><img src="mark.svg" width="42" height="28" alt="MULIGHT"><b>沐光配音库</b></div><a href="https://github.com/HeyMulight/mulight-voice-library#install" target="_blank" rel="noopener">安装 Skill ↗</a></header>
+<main class="ml-main">
+  <div class="ml-intro"><div><p>VOICE LIBRARY &nbsp; / &nbsp; MULIGHT</p><h1>挑一把好声音<span>。</span></h1></div><div>18 种语言和方言，点击角色试听。<br>选好声音，复制指令给 Codex 读你的稿子。</div></div>
+  <div id="ml-root"></div>
+  <footer><span>AI 合成样音 &nbsp; · &nbsp; 试听不消耗额度 &nbsp; · &nbsp; 文案仅在本页处理</span><a href="https://github.com/HeyMulight/mulight-voice-library" target="_blank" rel="noopener">GitHub ↗</a></footer>
+</main>
+<script src="catalog.js"></script>
+<script src="library.js"></script>
+<script>mountMulight(document.getElementById('ml-root'), ML_VOICES)</script>
+</body></html>
